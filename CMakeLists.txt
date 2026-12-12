@@ -32,7 +32,7 @@ file(GLOB MATEO_FACE_FILES CONFIGURE_DEPENDS
 juce_add_binary_data(MateoChoirData
     HEADER_NAME MateoChoirData.h
     NAMESPACE MateoChoirData
-    SOURCES Resources/about.txt ${MATEO_FACE_FILES})
+    SOURCES about.txt ${MATEO_FACE_FILES})
 set_target_properties(MateoChoirData PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 set(MATEO_DSP_SOURCES
