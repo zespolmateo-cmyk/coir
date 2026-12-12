@@ -13,7 +13,7 @@ jobs:
 
       - name: Download random singer faces (AI-generated people who do not exist)
         shell: bash
-        run: bash scripts/download_faces.sh
+        run: bash download_faces.sh
 
       - name: Configure (downloads JUCE 8.0.4)
         run: cmake -S . -B build -A x64
